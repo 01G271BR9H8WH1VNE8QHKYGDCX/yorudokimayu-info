@@ -23,6 +23,21 @@ export class NewsMaster {
 const newsMasterData: NewsMaster[] = [
     new NewsMaster({
         text: TranslatableValues.create([
+            ['ja', '2027-01-30 パノライブ！ vol.13'],
+            ['en', '2027-01-30 PANOLIVE! vol.13'],
+        ]),
+        links: [
+            new LinkMaster({
+                url: TranslatableValues.createUnifiedStatement('https://livepocket.jp/e/panolive_013'),
+                name: TranslatableValues.create([
+                    ['ja', '現地 (秋葉原エンタス) チケット'],
+                    ['en', 'Venue (Akihabara ENTAS) ticket'],
+                ]),
+            }),
+        ],
+    }),
+    new NewsMaster({
+        text: TranslatableValues.create([
             ['ja', '2027-02-07 ぶいかふぇ♪vol.349 『High ResoniX 1st GIG』'],
             ['en', '2027-02-07 Vcafe vol.349 "High ResoniX 1st GIG"'],
         ]),
